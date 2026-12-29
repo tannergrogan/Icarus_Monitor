@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icarus-monitor"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    # add labyak / other dependencies here if installable via pip/wheel
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
