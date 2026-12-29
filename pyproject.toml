@@ -8,7 +8,7 @@ version = "0.1.0"
 requires-python = ">=3.10"
 dependencies = [
     "requests",
-    # add labyak / other dependencies here if installable via pip/wheel
+    "labyak",
 ]
 
 [tool.setuptools.packages.find]
